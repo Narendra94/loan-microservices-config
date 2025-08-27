@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: global-config
+  cloud:
+    config:
+      fail-fast: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka
+
+# Common logging
+logging:
+  level:
+    root: INFO
+    org.springframework: INFO
